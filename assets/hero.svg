@@ -73,7 +73,7 @@
 
       <rect x="416" y="244" width="184" height="27" rx="13.5" fill="#0F2E3B" stroke="#1E5A6B" stroke-width="1"/>
       <circle cx="433" cy="257.5" r="3.4" fill="#38BDF8"/>
-      <text x="444" y="261.5" fill="#9FE8DC">25 public repositories</text>
+      <text x="444" y="261.5" fill="#9FE8DC">18 public repositories</text>
     </g>
   </g>
 </svg>
