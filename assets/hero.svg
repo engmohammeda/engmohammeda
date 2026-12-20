@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Mohammed Al-Bukhaiti — Surveying Engineer and Full-Stack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1628"/>
+      <stop offset="0.55" stop-color="#0F2027"/>
+      <stop offset="1" stop-color="#132B33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#36BCF7"/>
+      <stop offset="1" stop-color="#5EEAD4"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#36BCF7" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#36BCF7" stop-opacity="1"/>
+      <stop offset="1" stop-color="#36BCF7" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#36BCF7" fill-opacity="0.10"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.8" cy="0.35" r="0.75">
+      <stop offset="0" stop-color="#36BCF7" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#36BCF7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <rect width="1200" height="340" fill="url(#dots)"/>
+  <rect width="1200" height="340" fill="url(#glow)"/>
+
+  <!-- topographic contour lines (right side) -->
+  <g fill="none" stroke="#36BCF7" stroke-opacity="0.14" stroke-width="1.6">
+    <path d="M 760 40 C 830 10, 960 20, 1030 70 C 1100 120, 1150 190, 1090 250 C 1030 310, 890 320, 820 270 C 750 220, 700 130, 760 40 Z">
+      <animate attributeName="stroke-opacity" values="0.14;0.30;0.14" dur="5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 800 70 C 855 45, 950 52, 1005 92 C 1060 132, 1095 185, 1050 230 C 1000 278, 895 285, 845 248 C 792 208, 758 135, 800 70 Z">
+      <animate attributeName="stroke-opacity" values="0.30;0.14;0.30" dur="5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 845 100 C 880 82, 940 88, 978 116 C 1016 145, 1036 180, 1008 210 C 975 245, 905 250, 872 224 C 838 196, 818 148, 845 100 Z"/>
+    <path d="M 885 128 C 905 117, 942 121, 964 138 C 987 156, 997 176, 981 193 C 963 213, 923 216, 904 201 C 884 184, 874 152, 885 128 Z"/>
+    <path d="M 922 152 C 930 148, 944 149, 952 156 C 960 163, 963 171, 957 178 C 950 186, 936 187, 928 181 C 920 174, 917 160, 922 152 Z"/>
+  </g>
+
+  <!-- survey marker at contour center -->
+  <g stroke="#5EEAD4" stroke-width="1.6" fill="none" opacity="0.85">
+    <circle cx="940" cy="170" r="7" fill="#5EEAD4" fill-opacity="0.9" stroke="none">
+      <animate attributeName="r" values="7;9;7" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="940" cy="170" r="16" stroke-opacity="0.7">
+      <animate attributeName="r" values="16;26;16" dur="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.7;0;0.7" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <line x1="940" y1="144" x2="940" y2="156"/>
+    <line x1="940" y1="184" x2="940" y2="196"/>
+    <line x1="914" y1="170" x2="926" y2="170"/>
+    <line x1="954" y1="170" x2="966" y2="170"/>
+  </g>
+
+  <!-- corner brackets -->
+  <g stroke="#36BCF7" stroke-opacity="0.55" stroke-width="2" fill="none">
+    <path d="M 40 40 L 40 24 L 56 24"/>
+    <path d="M 1160 24 L 1176 24 L 1176 40"/>
+    <path d="M 40 300 L 40 316 L 56 316"/>
+    <path d="M 1160 316 L 1176 316 L 1176 300"/>
+  </g>
+
+  <!-- coordinates ribbon -->
+  <g font-family="'SF Mono', 'Fira Code', Consolas, monospace" font-size="13" fill="#36BCF7" fill-opacity="0.75">
+    <text x="60" y="56">24.7136° N · 46.6753° E</text>
+    <text x="1140" y="56" text-anchor="end">RIYADH · SAUDI ARABIA</text>
+  </g>
+
+  <!-- open to work pill -->
+  <g>
+    <rect x="60" y="86" width="164" height="30" rx="15" fill="#5EEAD4" fill-opacity="0.12" stroke="#5EEAD4" stroke-opacity="0.6"/>
+    <circle cx="80" cy="101" r="5" fill="#5EEAD4">
+      <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="94" y="106" font-family="'SF Mono', Consolas, monospace" font-size="13" fill="#5EEAD4" letter-spacing="1.5">OPEN TO WORK</text>
+  </g>
+
+  <!-- name -->
+  <text x="60" y="185" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="700" fill="#FFFFFF" letter-spacing="-0.5">Mohammed <tspan fill="url(#accent)">Al-Bukhaiti</tspan></text>
+
+  <!-- arabic name -->
+  <text x="60" y="224" font-family="'Segoe UI', 'Noto Sans Arabic', Arial, sans-serif" font-size="22" fill="#9FB3C8">محمد البخيتي</text>
+
+  <!-- role -->
+  <text x="60" y="262" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="600" fill="#E6F1FA">Surveying Engineer &#183; Full-Stack Developer</text>
+
+  <!-- accent underline -->
+  <rect x="60" y="278" width="330" height="2.5" rx="1.25" fill="url(#fade)"/>
+
+  <!-- tagline -->
+  <text x="60" y="308" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#8FA3B0">Building geospatial tools, transit systems &amp; AI-powered products</text>
+</svg>
