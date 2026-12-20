@@ -147,7 +147,7 @@ I'm **Mohammed Al-Bukhaiti (محمد البخيتي)** — a surveyor who codes.
 
 | Project | Description | Stack |
 | :-- | :-- | :-- |
-| **[nedutube-mcp](https://github.com/engmohammeda/nedutube-mcp)** | MCP server that turns YouTube playlists into structured lessons, analyses and study material | `TypeScript` `AI` `MCP` |
+| **[edutube-mcp](https://github.com/engmohammeda/edutube-mcp)** | MCP server that turns YouTube playlists into structured lessons, analyses, frames & quizzes with Google Gemini | `TypeScript` `AI` `MCP` |
 | **[mishrah](https://github.com/engmohammeda/mishrah)** | Job listings board with verified classification for Haraj | `TypeScript` `React` |
 | **[android-ci-template](https://github.com/engmohammeda/android-ci-template)** | Production-ready Android CI/CD pipeline — semantic versioning, releases, Telegram notifications | `CI/CD` `GitHub Actions` |
 | **[mypromptstemplate](https://github.com/engmohammeda/mypromptstemplate)** | Curated prompts & skills library for AI agents | `Python` `AI` |
@@ -215,11 +215,7 @@ I'm **Mohammed Al-Bukhaiti (محمد البخيتي)** — a surveyor who codes.
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=engmohammeda&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="GitHub trophies" />
-
-<br/><br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=engmohammeda&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=36BCF7&line=36BCF7&point=FFFFFF&area=true" alt="Activity graph" />
+<img width="100%" src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/contributions.svg" alt="Contribution heatmap — last 12 months" />
 
 <br/><br/>
 
