@@ -103,12 +103,12 @@ Today I design and ship **complete products end to end**: data model, UI, offlin
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="42%" valign="top">
       <a href="https://engmohammeda.github.io/RiyadhMetro-/web">
         <img src="https://raw.githubusercontent.com/engmohammeda/RiyadhMetro-/main/docs/img/network-preview.png" width="100%" alt="Riyadh Metro network preview" />
       </a>
     </td>
-    <td width="50%" valign="top">
+    <td width="58%" valign="top">
       <h3>🚇 Riyadh Metro Explorer</h3>
       <p>
         The entire public-transport network of Riyadh in one interactive app —
@@ -230,19 +230,19 @@ Today I design and ship **complete products end to end**: data model, UI, offlin
 
 <div align="center">
 
-**Languages**
+<b>Languages</b>
 
 <p><img src="https://skillicons.dev/icons?i=kotlin,cs,ts,js,py,html,css&theme=dark" alt="languages" /></p>
 
-**Product &amp; Frontend**
+<b>Product &amp; Frontend</b>
 
 <p><img src="https://skillicons.dev/icons?i=android,react,tailwind,vite,threejs,figma&theme=dark" alt="frontend" /></p>
 
-**Backend &amp; Data**
+<b>Backend &amp; Data</b>
 
 <p><img src="https://skillicons.dev/icons?i=nodejs,express,flask,sqlite,postgres&theme=dark" alt="backend" /></p>
 
-**Delivery &amp; Tooling**
+<b>Delivery &amp; Tooling</b>
 
 <p><img src="https://skillicons.dev/icons?i=gradle,git,github,githubactions,docker,linux,bash,vscode&theme=dark" alt="devops" /></p>
 
