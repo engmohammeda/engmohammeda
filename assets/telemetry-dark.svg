@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="290" viewBox="0 0 1200 290" role="img" aria-label="GitHub engineering telemetry and core programming languages">
+  <defs>
+    <clipPath id="barClip"><rect x="626" y="98" width="526" height="18" rx="9"/></clipPath>
+  </defs>
+  <rect width="1200" height="290" rx="16" fill="#0D1117"/>
+
+  <!-- Left panel: Engineering Telemetry -->
+  <rect x="1" y="1" width="576" height="288" rx="14" fill="#11161F" stroke="#242C3A" stroke-width="1.5"/>
+  <text x="34" y="42" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" font-weight="700" letter-spacing="1.6" fill="#F5B82E">ENGINEERING TELEMETRY · 12 MONTHS</text>
+  <text x="544" y="42" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#6C798F" text-anchor="end">UPDATED 2026-12-20</text>
+  <line x1="34" y1="58" x2="544" y2="58" stroke="#242C3A" stroke-width="1"/>
+
+  <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+    <!-- 2x2 KPI Grid -->
+    <text x="34" y="114" font-size="40" font-weight="700" fill="#F5B82E">594</text>
+    <text x="34" y="138" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#6C798F">TOTAL CONTRIBUTIONS (PUB + PRIV)</text>
+
+    <text x="308" y="114" font-size="40" font-weight="700" fill="#F4F6FA">26</text>
+    <text x="308" y="138" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#6C798F">REPOS (19 PUBLIC · 7 PRIVATE)</text>
+
+    <line x1="34" y1="164" x2="544" y2="164" stroke="#242C3A" stroke-width="1" stroke-dasharray="3 4"/>
+
+    <text x="34" y="218" font-size="34" font-weight="700" fill="#2DD4BF">66</text>
+    <text x="34" y="242" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#6C798F">PEAK DAY (2026-08-26)</text>
+
+    <text x="308" y="218" font-size="34" font-weight="700" fill="#F4F6FA">10d</text>
+    <text x="308" y="242" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#6C798F">LONGEST STREAK · 51 ACTIVE DAYS</text>
+  </g>
+
+  <!-- Right panel: Core Programming Languages -->
+  <rect x="594" y="1" width="605" height="288" rx="14" fill="#11161F" stroke="#242C3A" stroke-width="1.5"/>
+  <text x="626" y="42" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" font-weight="700" letter-spacing="1.6" fill="#2DD4BF">CORE PROGRAMMING LANGUAGES</text>
+  <text x="1166" y="42" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#6C798F" text-anchor="end">25 NON-FORK REPOS</text>
+  <line x1="626" y1="58" x2="1166" y2="58" stroke="#242C3A" stroke-width="1"/>
+
+  <g clip-path="url(#barClip)">
+    <rect x="626" y="98" width="360" height="18" fill="#A97BFF"/><rect x="986" y="98" width="55" height="18" fill="#F5B82E"/><rect x="1041" y="98" width="48" height="18" fill="#3B82F6"/><rect x="1089" y="98" width="38" height="18" fill="#2DD4BF"/><rect x="1127" y="98" width="14" height="18" fill="#34D399"/><rect x="1141" y="98" width="11" height="18" fill="#F472B6"/>
+  </g>
+
+  <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+    <circle cx="633" cy="143" r="5.5" fill="#A97BFF"/><text x="648" y="148" font-size="14" font-weight="600" fill="#F4F6FA">Kotlin</text><text x="862" y="148" font-size="13" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#6C798F" text-anchor="end">68.4%</text><circle cx="901" cy="143" r="5.5" fill="#F5B82E"/><text x="916" y="148" font-size="14" font-weight="600" fill="#F4F6FA">JavaScript</text><text x="1130" y="148" font-size="13" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#6C798F" text-anchor="end">10.4%</text><circle cx="633" cy="185" r="5.5" fill="#3B82F6"/><text x="648" y="190" font-size="14" font-weight="600" fill="#F4F6FA">TypeScript</text><text x="862" y="190" font-size="13" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#6C798F" text-anchor="end">9.1%</text><circle cx="901" cy="185" r="5.5" fill="#2DD4BF"/><text x="916" y="190" font-size="14" font-weight="600" fill="#F4F6FA">Python</text><text x="1130" y="190" font-size="13" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#6C798F" text-anchor="end">7.3%</text><circle cx="633" cy="227" r="5.5" fill="#34D399"/><text x="648" y="232" font-size="14" font-weight="600" fill="#F4F6FA">C#</text><text x="862" y="232" font-size="13" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#6C798F" text-anchor="end">2.8%</text><circle cx="901" cy="227" r="5.5" fill="#F472B6"/><text x="916" y="232" font-size="14" font-weight="600" fill="#F4F6FA">C++</text><text x="1130" y="232" font-size="13" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#6C798F" text-anchor="end">1.9%</text>
+  </g>
+  <text x="626" y="264" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" fill="#6C798F">Excludes HTML/CSS markup &amp; build scripts · weighted by bytes across non-fork repos</text>
+</svg>

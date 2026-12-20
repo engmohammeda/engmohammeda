@@ -1,8 +1,7 @@
 name: Update Blog Posts
 
+# Manual-only until dev.to/feed/engmohammeda is active (currently returns 404).
 on:
-  schedule:
-    - cron: "0 0 * * *"
   workflow_dispatch:
 
 jobs:

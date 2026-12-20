@@ -1,323 +1,308 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/hero.svg" width="100%" alt="Mohammed Al-Bukhaiti — Surveying Engineer · Software Developer" />
-
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live_site-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white)](https://engmohammeda.github.io/portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammed_Al--Bukhaiti-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-albukhaiti-215a41302/)
-[![Email](https://img.shields.io/badge/Email-mohammedalbkhyty@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mohammedalbkhyty@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-+966_56_674_3293-22C55E?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/966566743293)
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=engmohammeda&label=Profile%20views&color=0EA5E9&style=flat-square" alt="profile views" />
-<img src="https://img.shields.io/github/followers/engmohammeda?label=Followers&style=flat-square&color=0EA5E9" alt="followers" />
-<img src="https://img.shields.io/badge/Focus-Geospatial,_Android,_AI-5EEAD4?style=flat-square" alt="focus" />
-<img src="https://img.shields.io/badge/Status-Open_to_work-34D399?style=flat-square" alt="open to work" />
-
-</div>
-
-<img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/divider.svg" width="100%" alt="" />
-
-## About
-
-> **Surveying engineer by training. Software developer by obsession.**
-> I build the tools I always wished existed in the field — then I ship them.
-
-I spent my training on total stations, digital levels and GNSS/RTK receivers, and I kept running into the same wall: the best field work in the world dies in a spreadsheet at the end of the day. So I started writing the software myself — native Android apps that survive offline job sites, geospatial web apps that make transit data usable, and AI tooling that removes the repetitive parts of engineering work.
-
-Today I design and ship **complete products end to end**: data model, UI, offline reliability, release pipeline, and the documentation that makes them adoptable. Everything ships bilingual (Arabic-first / RTL), because software built for one language is software built for half the users.
-
-<sub>**بالعربي:** فني مساحة وطرق، أبني البرمجيات التي تنقل بيانات الحقل من الجهاز إلى نتيجة جاهزة — تطبيقات أندرويد تعمل دون إنترنت، وتطبيقات ويب جغرافية، وأدوات ذكاء اصطناعي. كل مشروع ثنائي اللغة، بمعمارية نظيفة ومسار إصدار كامل.</sub>
-
-<table>
-  <tr>
-    <td>🎓 <b>Education</b></td>
-    <td>Diploma in Surveying &amp; Road Engineering — 2025</td>
-  </tr>
-  <tr>
-    <td>📍 <b>Based in</b></td>
-    <td>Riyadh, Saudi Arabia 🇸🇦</td>
-  </tr>
-  <tr>
-    <td>🗣️ <b>Languages</b></td>
-    <td>Arabic (native) · English (professional)</td>
-  </tr>
-  <tr>
-    <td>🔭 <b>Currently</b></td>
-    <td>Shipping <b>Nasaq</b> (Android) and extending the <b>Al-Bakhiti</b> surveying suite for AutoCAD / Civil 3D</td>
-  </tr>
-  <tr>
-    <td>🤝 <b>Open to</b></td>
-    <td>Software engineering roles · geospatial &amp; mobile contracts · serious collaboration</td>
-  </tr>
-</table>
-
-<img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/divider.svg" width="100%" alt="" />
-
-## What I Do
-
-<table>
-  <tr>
-    <td width="25%" valign="top" align="center">
-      <h3>🧭</h3>
-      <b>Geospatial &amp; Survey Software</b>
-    </td>
-    <td width="75%" valign="top">
-      Field-to-office workflows: traverse and inverse computation, Bowditch adjustment, closure accuracy as <b>1 : N</b>, Shoelace areas, longitudinal profiles, UTM handling, and interchange with <b>KML/KMZ · GeoJSON · CSV · GTFS</b>. Domain-exact math, not approximations.
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" align="center">
-      <h3>📱</h3>
-      <b>Android Engineering</b>
-    </td>
-    <td valign="top">
-      Native <b>Kotlin + Jetpack Compose</b> with Material 3. Offline-first architectures (Room, Hilt, WorkManager), RTL/bilingual UI done properly, and release pipelines that produce signed, versioned APKs automatically.
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" align="center">
-      <h3>🌐</h3>
-      <b>Web &amp; 3D Experiences</b>
-    </td>
-    <td valign="top">
-      <b>React + TypeScript + Vite + Tailwind</b> single-page products, and <b>Three.js</b> scenes that explain technical domains instead of decorating them. Map UIs with Leaflet, offline-friendly static deployment on GitHub Pages.
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" align="center">
-      <h3>🤖</h3>
-      <b>AI &amp; Automation</b>
-    </td>
-    <td valign="top">
-      Multi-agent systems, <b>MCP servers</b>, prompt and skill libraries, and Gemini-powered pipelines that turn raw media into structured, checkable output. AI as an engineering tool — not a gimmick.
-    </td>
-  </tr>
-</table>
-
-<img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/divider.svg" width="100%" alt="" />
-
-## Featured Work
-
-<table>
-  <tr>
-    <td width="42%" valign="top">
-      <a href="https://engmohammeda.github.io/RiyadhMetro-/web">
-        <img src="https://raw.githubusercontent.com/engmohammeda/RiyadhMetro-/main/docs/img/network-preview.png" width="100%" alt="Riyadh Metro network preview" />
-      </a>
-    </td>
-    <td width="58%" valign="top">
-      <h3>🚇 Riyadh Metro Explorer</h3>
-      <p>
-        The entire public-transport network of Riyadh in one interactive app —
-        <b>6 metro lines · 83 stations · 176 km of track · 88 bus routes · 3,010 stops</b>.
-        Multimodal trip planning across metro, bus and walking, with fares, transfers and short shareable links.
-      </p>
-      <p>
-        Every dataset is exportable as <b>KML / KMZ, GeoJSON, CSV and full GTFS</b> — so planners and students can
-        reuse it in Google Earth, My Maps or QGIS instead of retyping it.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet" />
-        <img src="https://img.shields.io/badge/GTFS-0F766E?style=flat-square&logoColor=white" alt="GTFS" />
-        <img src="https://img.shields.io/badge/License-MIT-22C55E?style=flat-square" alt="MIT" />
-      </p>
-      <p>
-        <a href="https://engmohammeda.github.io/RiyadhMetro-/web"><b>Live app →</b></a> &nbsp;·&nbsp;
-        <a href="https://github.com/engmohammeda/RiyadhMetro-">Source</a>
-      </p>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⌨️ Nasaq — نَسَق</h3>
-      <p>
-        A native Android trainer for <b>Arabic and English touch typing</b>, built around a progressive curriculum
-        that preserves Arabic diacritics (تشكيل) while you practise — the detail every other typing app gets wrong.
-      </p>
-      <p>
-        Real performance analytics, safe session resume, and a CI/CD pipeline that builds a <b>signed APK</b>,
-        bumps <code>versionCode</code>, publishes the GitHub Release and pushes it to Telegram on every push.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-        <img src="https://img.shields.io/badge/Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Compose" />
-        <img src="https://img.shields.io/badge/Room-3DDC84?style=flat-square&logo=sqlite&logoColor=white" alt="Room" />
-        <img src="https://img.shields.io/badge/Hilt-0EA5E9?style=flat-square&logo=android&logoColor=white" alt="Hilt" />
-      </p>
-      <p>
-        <a href="https://github.com/engmohammeda/nasaq/releases/latest"><b>Download APK →</b></a> &nbsp;·&nbsp;
-        <a href="https://github.com/engmohammeda/nasaq">Source</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌍 GeoField — Field Survey Companion</h3>
-      <p>
-        A fully <b>offline, bilingual (Arabic/English, RTL-first)</b> assistant for field surveyors: record points and
-        instantly get <b>distances, bearings in DMS, Shoelace areas, and traverse closure</b> with Bowditch adjustment
-        and <b>1 : N</b> accuracy.
-      </p>
-      <p>
-        Longitudinal profiles drawn on a hand-built Canvas, plot diagrams with north arrows and scale bars,
-        and CSV/GeoJSON export — <b>zero internet required</b>, because job sites rarely have signal.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-        <img src="https://img.shields.io/badge/Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Compose" />
-        <img src="https://img.shields.io/badge/Material_3-36BCF7?style=flat-square&logo=materialdesign&logoColor=white" alt="Material 3" />
-        <img src="https://img.shields.io/badge/Offline_first-2E7D32?style=flat-square&logo=android&logoColor=white" alt="Offline first" />
-      </p>
-      <p><a href="https://github.com/engmohammeda/GeoField"><b>Source →</b></a></p>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="38%" valign="top" align="center">
-      <a href="https://engmohammeda.github.io/portfolio/">
-        <img src="https://raw.githubusercontent.com/engmohammeda/portfolio/main/src/assets/images/hero-station.webp" width="100%" alt="Interactive 3D portfolio — total station" />
-      </a>
-    </td>
-    <td width="62%" valign="top">
-      <h3>🏗️ Interactive 3D Portfolio</h3>
-      <p>
-        A portfolio that argues its case by being the proof: an <b>interactive Three.js surveying world</b> with a
-        total-station hero model, a layered 3D site (contours, road, subdivision, building), live survey-point uploads
-        with real coordinates, an equipment depth carousel (Total Station · Digital Level · GNSS/RTK), and a career
-        timeline laid out as survey chainage — <code>ST 0+000 → ST 0+300</code>.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
-        <img src="https://img.shields.io/badge/Vite_7-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-        <img src="https://img.shields.io/badge/Tailwind_4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
-      </p>
-      <p>
-        <a href="https://engmohammeda.github.io/portfolio/"><b>Live site →</b></a> &nbsp;·&nbsp;
-        <a href="https://github.com/engmohammeda/portfolio">Source</a>
-      </p>
-    </td>
-  </tr>
-</table>
-
-> 🔒 **Private / commercial work** — source available on request:
-> **Al-Bakhiti Survey** (v3.3.0) is a C# / .NET 8 plugin for **AutoCAD &amp; Civil 3D 2021–2026**: 40+ surveying commands (traverse, Bowditch, curves, staking, offsets, levels), CSV/tables, TIN surfaces, alignment and coridor BOQ, drainage structures, and Google Earth KML export — with a fully Arabic command bar. Also **Z-Mastery / Zimaster**, a Kotlin + Compose English-learning platform using an **FSRS** memory engine, and **Oqoul AI (عقول)**, an Arabic multi-agent assistant built on Flask and Gemini.
-
-<img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/divider.svg" width="100%" alt="" />
-
-## More Work
-
-| Project | What it is | Stack |
-| :-- | :-- | :-- |
-| **[edutube-mcp](https://github.com/engmohammeda/edutube-mcp)** | MCP server that turns YouTube playlists into structured lessons, analyses, frames and quizzes, with Gemini and automatic model rotation | `TypeScript` `MCP` `AI` |
-| **[android-ci-template](https://github.com/engmohammeda/android-ci-template)** | Production-grade Android CI/CD template: semantic versioning, signed releases, Telegram notifications, Pages | `GitHub Actions` `Gradle` |
-| **[mishrah](https://github.com/engmohammeda/mishrah)** | Job-listings board with verified classification, built for the Haraj marketplace | `TypeScript` `React` |
-| **[sounds-app](https://github.com/engmohammeda/sounds-app)** | Sleep sounds and frequency generator — 80+ procedurally generated audio beds, no bundled assets | `Kotlin` `Compose` |
-| **[mypromptstemplate](https://github.com/engmohammeda/mypromptstemplate)** | Curated prompts and skills library for AI coding agents | `Python` `AI` |
-| **[Zimaster Packs](https://github.com/engmohammeda/zimaster-packs)** | `.zpack` course-pack distribution format for in-app content delivery | `JSON` `Release ops` |
-
-<img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/divider.svg" width="100%" alt="" />
-
-## Toolbox
-
-<div align="center">
-
-<b>Languages</b>
-
-<p><img src="https://skillicons.dev/icons?i=kotlin,cs,ts,js,py,html,css&theme=dark" alt="languages" /></p>
-
-<b>Product &amp; Frontend</b>
-
-<p><img src="https://skillicons.dev/icons?i=android,react,tailwind,vite,threejs,figma&theme=dark" alt="frontend" /></p>
-
-<b>Backend &amp; Data</b>
-
-<p><img src="https://skillicons.dev/icons?i=nodejs,express,flask,sqlite,postgres&theme=dark" alt="backend" /></p>
-
-<b>Delivery &amp; Tooling</b>
-
-<p><img src="https://skillicons.dev/icons?i=gradle,git,github,githubactions,docker,linux,bash,vscode&theme=dark" alt="devops" /></p>
-
-</div>
-
-<table align="center">
-  <tr>
-    <td><b>🧭 Surveying domain</b></td>
-    <td>Total station · digital level · GNSS/RTK · traverse &amp; closure · UTM · KML/KMZ · GeoJSON · GTFS</td>
-  </tr>
-  <tr>
-    <td><b>📱 Android</b></td>
-    <td>Kotlin · Jetpack Compose · Material 3 · Room · Hilt · WorkManager · RTL &amp; bilingual UI</td>
-  </tr>
-  <tr>
-    <td><b>🤖 AI engineering</b></td>
-    <td>MCP servers · multi-agent orchestration · prompt systems · Gemini API · model rotation &amp; fallbacks</td>
-  </tr>
-  <tr>
-    <td><b>⚙️ Ship it</b></td>
-    <td>GitHub Actions · signed releases · semantic versioning · static deployment · technical documentation</td>
-  </tr>
-</table>
-
-<img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/divider.svg" width="100%" alt="" />
-
-## How I Work
-
-1. **Domain first, code second.** The math has to be right before the UI is pretty — a bearing off by a minute of arc is a wrong answer, not a rounding issue.
-2. **Offline is a feature, not a fallback.** Field software is only as good as its worst connection.
-3. **Bilingual by default.** Arabic-first design and true RTL are architectural decisions, never a translation layer bolted on at the end.
-4. **If it isn't released, it isn't finished.** Signed builds, versioned APKs, documented installs, working CI — every project here is end-to-end.
-
-<img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/divider.svg" width="100%" alt="" />
-
-## GitHub Analytics
-
-<div align="center">
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=engmohammeda&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=070E1A&title_color=5EEAD4&icon_color=38BDF8&text_color=c9d1d9" alt="GitHub stats" />
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=engmohammeda&layout=compact&langs_count=7&theme=tokyonight&hide_border=true&bg_color=070E1A&title_color=5EEAD4&text_color=c9d1d9" alt="Top languages" />
+<a href="https://engmohammeda.github.io/portfolio/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/hero-dark.jpg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/hero-light.jpg" />
+    <img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/hero-dark.jpg" width="100%" alt="Mohammed Al-Bukhaiti — Surveying & Roads Engineer · Software Developer" />
+  </picture>
+</a>
 
 <br/><br/>
 
-<img width="100%" src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/contributions.svg" alt="Contribution heatmap — last 12 months" />
+[![3D Portfolio](https://img.shields.io/badge/3D_Portfolio-Live_Site-F5B82E?style=flat-square&logo=googlechrome&logoColor=0A0C10&labelColor=11151D)](https://engmohammeda.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammed_Al--Bukhaiti-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=11151D)](https://www.linkedin.com/in/mohammed-albukhaiti-215a41302/)
+[![Email](https://img.shields.io/badge/Email-mohammedalbkhyty@gmail.com-2DD4BF?style=flat-square&logo=gmail&logoColor=0A0C10&labelColor=11151D)](mailto:mohammedalbkhyty@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-+966_56_674_3293-22C55E?style=flat-square&logo=whatsapp&logoColor=white&labelColor=11151D)](https://wa.me/966566743293)
+![Profile Views](https://komarev.com/ghpvc/?username=engmohammeda&label=Views&color=F5B82E&labelColor=11151D&style=flat-square)
+
+</div>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/sec-profile-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/sec-profile-light.png" />
+  <img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/sec-profile-dark.png" width="100%" alt="ST 0+000 · Profile" />
+</picture>
+
+<br/>
+
+<table>
+  <tr>
+    <td width="52%" valign="top">
+      <p><b>Surveying engineer by training. Software builder by obsession.</b></p>
+      <p>
+        I started on total stations, digital levels, and GNSS/RTK receivers — and kept seeing good field data
+        die inside fragile spreadsheets. So I started building the software myself: <b>offline-first Android apps</b>
+        that work with zero signal, <b>geospatial web platforms</b> that unlock transit &amp; survey data,
+        <b>AutoCAD / Civil 3D plugins</b>, and <b>AI / MCP tooling</b> that eliminates repetitive engineering work.
+      </p>
+      <p>
+        Every product ships <b>end-to-end</b>: domain-exact math, clean architecture, bilingual <b>Arabic-first (RTL)</b> UX,
+        and automated signed release pipelines.
+      </p>
+    </td>
+    <td width="48%" valign="top" align="right" dir="rtl">
+      <p><b>مهندس مساحة وطرق بالتأهيل… ومطوّر برمجيات بالشغف.</b></p>
+      <p>
+        عملت على أجهزة التوتال ستيشن والميزان الرقمي و<b>GNSS/RTK</b>، ورأيت كيف تضيع دقة القياسات الميدانية
+        داخل جداول بيانات يدوية متكررة — فبدأت ببناء الأدوات بنفسي: <b>تطبيقات أندرويد تعمل دون إنترنت</b>،
+        و<b>منصات ويب جغرافية وتفاعلية ثلاثية الأبعاد</b>، وإضافات <b>AutoCAD / Civil 3D</b>، و<b>أدوات ذكاء اصطناعي وMCP</b>.
+      </p>
+      <p>
+        أبني كل مشروع <b>من الفكرة حتى الإصدار الموقّع</b>: حسابات هندسية دقيقة، واجهة ثنائية اللغة (<b>عربي / إنجليزي RTL</b>)، وخط أتمتة CI/CD كامل.
+      </p>
+    </td>
+  </tr>
+</table>
+
+<table align="center">
+  <tr>
+    <td align="center">🎓 <b>Diploma</b><br/><sub>Surveying &amp; Roads · 2025</sub></td>
+    <td align="center">📍 <b>Base</b><br/><sub>Riyadh, Saudi Arabia 🇸🇦</sub></td>
+    <td align="center">🗣️ <b>Languages</b><br/><sub>Arabic (Native) · English</sub></td>
+    <td align="center">🔭 <b>Focus</b><br/><sub>Nasaq · GeoField · Civil 3D</sub></td>
+    <td align="center">🤝 <b>Availability</b><br/><sub>Open to Roles &amp; Contracts</sub></td>
+  </tr>
+</table>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/sec-disciplines-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/sec-disciplines-light.png" />
+  <img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/sec-disciplines-dark.png" width="100%" alt="ST 0+050 · Core Disciplines" />
+</picture>
+
+<br/>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧭 Geospatial &amp; Survey Software</h3>
+      <p>Field-to-office computation: traverse &amp; inverse math, Bowditch adjustment, <b>1 : N</b> closure precision, Shoelace areas, longitudinal profiles, UTM, and interchange across <b>KML/KMZ · GeoJSON · CSV · GTFS</b>.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📱 Native Android Engineering</h3>
+      <p><b>Kotlin + Jetpack Compose</b> with Material 3. Offline-first architectures (Room, DataStore, Hilt, WorkManager), true RTL/bilingual design, custom Canvas &amp; AudioTrack DSP, and automated signed APK/AAB pipelines.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 Web &amp; 3D Experiences</h3>
+      <p><b>React 19 · Next.js 16 · TypeScript · Tailwind 4</b> products, interactive <b>Three.js</b> surveying worlds that explain real engineering domains, and high-density Leaflet GIS web apps.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 AI &amp; MCP Automation</h3>
+      <p><b>MCP stdio servers</b>, multi-agent orchestration, curated <code>SKILL.md</code> engineering rulebooks, and Gemini pipelines with automatic model rotation and windowed fallback recovery.</p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/sec-work-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/sec-work-light.png" />
+  <img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/sec-work-dark.png" width="100%" alt="ST 0+100 · Selected Work" />
+</picture>
+
+<br/>
+
+<!-- 01: Riyadh Metro Explorer -->
+<a href="https://engmohammeda.github.io/RiyadhMetro-/web">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/showcase-riyadh-dark.jpg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/showcase-riyadh-light.jpg" />
+    <img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/showcase-riyadh-dark.jpg" width="100%" alt="Riyadh Metro & Bus Explorer" />
+  </picture>
+</a>
+<p align="right">
+  <a href="https://engmohammeda.github.io/RiyadhMetro-/web"><img src="https://img.shields.io/badge/Live_App-Launch-2DD4BF?style=flat-square&labelColor=11151D&logo=googlechrome&logoColor=0A0C10" alt="Launch Riyadh Metro Explorer" /></a>
+  <a href="https://github.com/engmohammeda/RiyadhMetro-"><img src="https://img.shields.io/badge/Source-GitHub-F5B82E?style=flat-square&labelColor=11151D&logo=github&logoColor=white" alt="Riyadh Metro Source" /></a>
+</p>
+
+<br/>
+
+<!-- 02: Nasaq -->
+<a href="https://github.com/engmohammeda/nasaq/releases/latest">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/showcase-nasaq-dark.jpg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/showcase-nasaq-light.jpg" />
+    <img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/showcase-nasaq-dark.jpg" width="100%" alt="Nasaq — Arabic & English Touch-Typing Trainer" />
+  </picture>
+</a>
+<p align="right">
+  <a href="https://github.com/engmohammeda/nasaq/releases/latest"><img src="https://img.shields.io/badge/Download_APK-v2.0.2-F5B82E?style=flat-square&labelColor=11151D&logo=android&logoColor=3DDC84" alt="Download Nasaq APK" /></a>
+  <a href="https://github.com/engmohammeda/nasaq"><img src="https://img.shields.io/badge/Source-GitHub-2DD4BF?style=flat-square&labelColor=11151D&logo=github&logoColor=white" alt="Nasaq Source" /></a>
+</p>
+
+<br/>
+
+<!-- 03: Interactive 3D Portfolio -->
+<a href="https://engmohammeda.github.io/portfolio/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/showcase-portfolio-dark.jpg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/showcase-portfolio-light.jpg" />
+    <img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/showcase-portfolio-dark.jpg" width="100%" alt="Interactive 3D Surveying Portfolio" />
+  </picture>
+</a>
+<p align="right">
+  <a href="https://engmohammeda.github.io/portfolio/"><img src="https://img.shields.io/badge/Live_3D_Site-Visit-F5B82E?style=flat-square&labelColor=11151D&logo=threedotjs&logoColor=white" alt="Visit 3D Portfolio" /></a>
+  <a href="https://github.com/engmohammeda/portfolio"><img src="https://img.shields.io/badge/Source-GitHub-2DD4BF?style=flat-square&labelColor=11151D&logo=github&logoColor=white" alt="Portfolio Source" /></a>
+</p>
+
+<br/>
+
+<!-- 04 & 05: Side-by-side Studio Cards -->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/engmohammeda/GeoField">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/showcase-geofield-dark.png" />
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/showcase-geofield-light.png" />
+          <img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/showcase-geofield-dark.png" width="100%" alt="GeoField — Field Survey Companion" />
+        </picture>
+      </a>
+      <p align="right">
+        <a href="https://github.com/engmohammeda/GeoField/releases/latest"><b>Download v1.0.0 APK</b></a> &nbsp;·&nbsp;
+        <a href="https://github.com/engmohammeda/GeoField"><b>Source →</b></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/engmohammeda/edutube-mcp">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/showcase-edutube-dark.png" />
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/showcase-edutube-light.png" />
+          <img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/showcase-edutube-dark.png" width="100%" alt="Edutube MCP — AI Video to Lesson Server" />
+        </picture>
+      </a>
+      <p align="right">
+        <a href="https://github.com/engmohammeda/edutube-mcp"><b>Repository &amp; Docs →</b></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/sec-index-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/sec-index-light.png" />
+  <img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/sec-index-dark.png" width="100%" alt="ST 0+200 · Engineering Index" />
+</picture>
+
+<br/>
+
+| System | Description | Stack | Status |
+| :-- | :-- | :-- | :-- |
+| **[Mishrah Pro · مِشراح برو](https://github.com/engmohammeda/mishrah)** | Arabic job-intelligence board for Haraj: NDJSON live scanning, 14-sector classifier, scam warnings, location verification &amp; 100-point quality scoring | `Next.js 16` `PostgreSQL` `Drizzle` `TS` | Active |
+| **[sounds-app](https://github.com/engmohammeda/sounds-app)** | Sleep sounds &amp; frequency generator — 80+ procedurally synthesized audio beds across 28 waveforms via `AudioTrack`, zero bundled audio files | `Kotlin` `Compose` `DSP` | Open Source |
+| **[android-ci-template](https://github.com/engmohammeda/android-ci-template)** | Production Android release factory: tests, lint, semver, signed APK/AAB, GitHub Release, Pages, Telegram alerts &amp; optional Google Play upload | `GitHub Actions` `Gradle 8` | [`v0.2.3`](https://github.com/engmohammeda/android-ci-template/releases/latest) |
+| **[Elite Agent Skills](https://github.com/engmohammeda/mypromptstemplate)** | Curated library of verifiable `SKILL.md` rulebooks turning generic coding agents into disciplined engineers, designers &amp; release managers | `Python` `CI` `AI Agents` | Open Source |
+| **[zimaster-packs](https://github.com/engmohammeda/zimaster-packs)** | Versioned `.zpack` course-pack distribution channel for in-app offline curriculum delivery | `JSON` `Release Ops` | Active |
+
+> **🔒 Private &amp; Commercial Systems** — architecture overview available on request:
+> - **Al-Bukhaiti Survey (v3.3.0)** — `C# / .NET 8` plugin for **AutoCAD &amp; Civil 3D 2021–2026** with 40+ surveying commands (traverse, Bowditch, curves, staking, offsets, levels), CSV/tables, TIN surfaces, alignment &amp; corridor BOQ, drainage structures, Google Earth KML export, and a native Arabic command bar.
+> - **Zimaster / Z-Mastery** — `Kotlin + Compose` English-learning platform powered by an **FSRS** spaced-repetition memory engine.
+> - **Oqoul AI (عقول)** — Arabic multi-agent assistant built on `Flask` and Google `Gemini`.
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/sec-stack-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/sec-stack-light.png" />
+  <img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/sec-stack-dark.png" width="100%" alt="ST 0+250 · Technical Stack" />
+</picture>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/stack-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/stack-light.png" />
+  <img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/stack-dark.png" width="100%" alt="Technical stack matrix across Surveying & GIS, Android, Web & 3D, AI & MCP, Backend, and CI/CD" />
+</picture>
 
 <br/><br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/sec-telemetry-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/sec-telemetry-light.png" />
+  <img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/sec-telemetry-dark.png" width="100%" alt="ST 0+300 · Activity & Telemetry" />
 </picture>
 
-</div>
+<br/>
 
-<img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/divider.svg" width="100%" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/telemetry-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/telemetry-light.svg" />
+  <img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/telemetry-dark.svg" width="100%" alt="Engineering telemetry and core programming languages breakdown" />
+</picture>
 
-## Let's Build Something
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/contributions-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/contributions-light.svg" />
+  <img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/contributions-dark.svg" width="100%" alt="52-week contribution activity heatmap" />
+</picture>
+
+<br/>
+
+<details>
+  <summary><b>▸ Interactive Contribution Snake</b></summary>
+  <br/>
+  <div align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/output/github-snake-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/output/github-snake.svg" />
+      <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/output/github-snake-dark.svg" width="100%" />
+    </picture>
+  </div>
+</details>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/sec-principles-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/sec-principles-light.png" />
+  <img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/sec-principles-dark.png" width="100%" alt="ST 0+350 · Engineering Principles" />
+</picture>
+
+<br/>
+
+| # | Principle | Standard |
+| :-: | :-- | :-- |
+| **01** | **Domain first, code second.** | The math has to close before the UI looks pretty — a bearing off by one minute of arc is a wrong answer, not rounding noise. |
+| **02** | **Offline is a feature, not a fallback.** | Field tools are only as reliable as the worst construction-site signal. |
+| **03** | **Bilingual by architecture.** | Arabic-first typography and true RTL layout are foundational decisions, never an afterthought translation layer. |
+| **04** | **Unshipped code doesn't count.** | Signed APKs, semver releases, clear docs, and reproducible CI pipelines finish every build. |
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/sec-contact-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/sec-contact-light.png" />
+  <img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/sec-contact-dark.png" width="100%" alt="ST 0+400 · Contact" />
+</picture>
+
+<br/>
 
 <div align="center">
 
-<i>Open to engineering roles, geospatial and mobile contracts, and problems worth solving.<br/>If you need software that understands the field, we should talk.</i>
+[![Portfolio](https://img.shields.io/badge/3D_Portfolio-Visit_Site-F5B82E?style=for-the-badge&logo=googlechrome&logoColor=0A0C10&labelColor=11151D)](https://engmohammeda.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=11151D)](https://www.linkedin.com/in/mohammed-albukhaiti-215a41302/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Message-22C55E?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=11151D)](https://wa.me/966566743293)
+[![Email](https://img.shields.io/badge/Email-Write_Me-2DD4BF?style=for-the-badge&logo=gmail&logoColor=0A0C10&labelColor=11151D)](mailto:mohammedalbkhyty@gmail.com)
 
 <br/><br/>
 
-[![Email](https://img.shields.io/badge/Email-mohammedalbkhyty@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohammedalbkhyty@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-albukhaiti-215a41302/)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-22C55E?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/966566743293)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://engmohammeda.github.io/portfolio/)
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:070E1A,50:0B1B26,100:0E2630&height=120&section=footer&text=Thanks%20for%20stopping%20by&fontSize=20&fontColor=5EEAD4&animation=fadeIn&fontAlignY=72" alt="footer" />
-
-<sub>⭐️ <a href="https://github.com/engmohammeda">@engmohammeda</a> — Mohammed Al-Bukhaiti · محمد البخيتي</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/footer-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/footer-light.png" />
+  <img src="https://raw.githubusercontent.com/engmohammeda/engmohammeda/main/assets/footer-dark.png" width="100%" alt="ST 0+400 · End of Traverse · Mohammed Al-Bukhaiti" />
+</picture>
 
 </div>
